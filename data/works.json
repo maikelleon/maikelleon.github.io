@@ -188,7 +188,7 @@
    "pdf": "https://www.mdpi.com/2504-2289/10/1/22/pdf?version=1767710381",
    "oa_url": "https://www.mdpi.com/2504-2289/10/1/22/pdf?version=1767710381",
    "publisher": "Multidisciplinary Digital Publishing Institute",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Big Data and Cognitive Computing",
    "if": 5.3
   },
@@ -211,7 +211,7 @@
    "pdf": "https://www.techscience.com/files/onlinefirst/2026/9.23/TSP_CMC_87930/TSP_CMC_87930.pdf",
    "oa_url": "https://www.techscience.com/files/onlinefirst/2026/9.23/TSP_CMC_87930/TSP_CMC_87930.pdf",
    "publisher": "",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Computers, Materials & Continua",
    "if": 2.4
   },
@@ -234,7 +234,7 @@
    "pdf": "",
    "oa_url": "",
    "publisher": "Elsevier BV",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Computer Science Review",
    "if": 17.5
   },
@@ -314,8 +314,8 @@
     "Maikel Leon"
    ],
    "date": "2022-04-27",
-   "pdf": "",
-   "oa_url": "https://research.tilburguniversity.edu/en/publications/2007d7e5-f201-4c0e-b1ae-50c71b14bf46",
+   "pdf": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
+   "oa_url": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
    "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "article",
    "journal": "IEEE Transactions on Cybernetics",
@@ -343,8 +343,8 @@
     "Koen Vanhoof"
    ],
    "date": "2018-11-01",
-   "pdf": "",
-   "oa_url": "http://hdl.handle.net/1942/27948",
+   "pdf": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
+   "oa_url": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "publisher": "World Scientific",
    "src_type": "article",
    "journal": "International Journal on Artificial Intelligence Tools",
@@ -373,7 +373,7 @@
     "Da Ruan",
     "Koen Vanhoof"
    ],
-   "date": "2013-03-20",
+   "date": "2013-03-21",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Science+Business Media",
@@ -439,7 +439,7 @@
     "Koen Vanhoof",
     "Geert Wets"
    ],
-   "date": "2010-11-11",
+   "date": "2010-11-12",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Science+Business Media",
@@ -467,7 +467,7 @@
    "date": "2026-09-23",
    "pdf": "https://wseas.com/journals/systems/2026/a985102-018(2026).pdf",
    "oa_url": "https://wseas.com/journals/systems/2026/a985102-018(2026).pdf",
-   "publisher": "",
+   "publisher": "World Scientific and Engineering Academy and Society",
    "src_type": "article"
   },
   {
@@ -591,7 +591,7 @@
    "journal_raw": "Discover Informatics",
    "volume": "1",
    "issue": "1",
-   "pages": "",
+   "pages": "1",
    "authors": [
     "Wu, Z.",
     "Leon, M."
@@ -603,12 +603,12 @@
    "date": "2026-06-10",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s44564-026-00003-4.pdf",
    "oa_url": "https://link.springer.com/content/pdf/10.1007/s44564-026-00003-4.pdf",
-   "publisher": "",
+   "publisher": "Springer Science+Business Media",
    "src_type": "editorial"
   },
   {
    "doi": "10.32473/flairs.39.1.141593",
-   "title": "Emerging AI Trends",
+   "title": "Emerging AI Trends: A 2025-2026 Synthesis",
    "year": 2026,
    "type": "journal-article",
    "journal_raw": "The International FLAIRS Conference Proceedings",
@@ -617,11 +617,11 @@
    "pages": "",
    "authors": [
     "Leon, M.",
-    "Plant, R."
+    "Plant, R. T."
    ],
    "authors_full": [
     "Maikel Leon",
-    "Robert Plant"
+    "Robert T. Plant"
    ],
    "date": "2026-05-06",
    "pdf": "https://journals.flvc.org/FLAIRS/article/download/141593/146932",
@@ -716,7 +716,7 @@
    "date": "2026-03-31",
    "pdf": "https://doi.org/10.37394/23209.2026.23.20",
    "oa_url": "https://doi.org/10.37394/23209.2026.23.20",
-   "publisher": "",
+   "publisher": "World Scientific and Engineering Academy and Society",
    "src_type": "article"
   },
   {
@@ -836,7 +836,7 @@
    "pdf": "https://www.mdpi.com/2504-2289/10/1/22/pdf?version=1767710381",
    "oa_url": "https://www.mdpi.com/2504-2289/10/1/22/pdf?version=1767710381",
    "publisher": "Multidisciplinary Digital Publishing Institute",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Big Data and Cognitive Computing",
    "if": 5.3
   },
@@ -859,7 +859,7 @@
    "pdf": "https://www.techscience.com/files/onlinefirst/2026/9.23/TSP_CMC_87930/TSP_CMC_87930.pdf",
    "oa_url": "https://www.techscience.com/files/onlinefirst/2026/9.23/TSP_CMC_87930/TSP_CMC_87930.pdf",
    "publisher": "",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Computers, Materials & Continua",
    "if": 2.4
   },
@@ -924,7 +924,7 @@
    "pdf": "",
    "oa_url": "",
    "publisher": "Elsevier BV",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Computer Science Review",
    "if": 17.5
   },
@@ -990,7 +990,7 @@
    "date": "2025-08-30",
    "pdf": "https://ojs.ukscip.com/index.php/jic/article/download/1434/964",
    "oa_url": "https://ojs.ukscip.com/index.php/jic/article/download/1434/964",
-   "publisher": "",
+   "publisher": "UK Scientific Publishing Limited",
    "src_type": "article"
   },
   {
@@ -1009,9 +1009,9 @@
     "Maikel Leon"
    ],
    "date": "2025-08-05",
-   "pdf": "http://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
-   "oa_url": "http://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
-   "publisher": "",
+   "pdf": "https://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
+   "oa_url": "https://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
+   "publisher": "Crimson Publishers",
    "src_type": "article"
   },
   {
@@ -1031,7 +1031,7 @@
    ],
    "date": "2025-08-01",
    "pdf": "",
-   "oa_url": "https://doi.org/10.55708/js0408004",
+   "oa_url": "",
    "publisher": "",
    "src_type": "article"
   },
@@ -1051,9 +1051,9 @@
     "Maikel Leon"
    ],
    "date": "2025-07-10",
-   "pdf": "http://crimsonpublishers.com/rdms/pdf/RDMS.001027.pdf",
-   "oa_url": "http://crimsonpublishers.com/rdms/pdf/RDMS.001027.pdf",
-   "publisher": "",
+   "pdf": "https://crimsonpublishers.com/rdms/pdf/RDMS.001027.pdf",
+   "oa_url": "https://crimsonpublishers.com/rdms/pdf/RDMS.001027.pdf",
+   "publisher": "Crimson Publishers",
    "src_type": "article"
   },
   {
@@ -1115,7 +1115,7 @@
    ],
    "date": "2025-04-01",
    "pdf": "",
-   "oa_url": "https://doi.org/10.55708/js0404002",
+   "oa_url": "",
    "publisher": "",
    "src_type": "article"
   },
@@ -1232,7 +1232,7 @@
    "date": "2024-12-31",
    "pdf": "https://doi.org/10.37394/23202.2024.23.46",
    "oa_url": "https://doi.org/10.37394/23202.2024.23.46",
-   "publisher": "",
+   "publisher": "World Scientific and Engineering Academy and Society",
    "src_type": "article"
   },
   {
@@ -1318,7 +1318,7 @@
    "date": "2024-08-28",
    "pdf": "http://dx.doi.org/10.5121/ijsc.2024.15302",
    "oa_url": "http://dx.doi.org/10.5121/ijsc.2024.15302",
-   "publisher": "",
+   "publisher": "Academy and Industry Research Collaboration Center (AIRCC)",
    "src_type": "article"
   },
   {
@@ -1339,7 +1339,7 @@
    "date": "2024-08-28",
    "pdf": "https://doi.org/10.5121/ijci.2024.130502",
    "oa_url": "https://doi.org/10.5121/ijci.2024.130502",
-   "publisher": "",
+   "publisher": "Academy and Industry Research Collaboration Center (AIRCC)",
    "src_type": "article"
   },
   {
@@ -1361,6 +1361,27 @@
    "pdf": "https://doi.org/10.5121/ijcseit.2024.14401",
    "oa_url": "https://doi.org/10.5121/ijcseit.2024.14401",
    "publisher": "",
+   "src_type": "article"
+  },
+  {
+   "doi": "10.5121/ijci.2024.130406",
+   "title": "Fuzzy Cognitive Maps as a Bridge between Symbolic and Sub-Symbolic Artificial Intelligence",
+   "year": 2024,
+   "type": "journal-article",
+   "journal_raw": "International Journal on Cybernetics & Informatics",
+   "volume": "13",
+   "issue": "4",
+   "pages": "57–75",
+   "authors": [
+    "Leon, M."
+   ],
+   "authors_full": [
+    "Maikel Leon"
+   ],
+   "date": "2024-08-16",
+   "pdf": "https://doi.org/10.5121/ijci.2024.130406",
+   "oa_url": "https://doi.org/10.5121/ijci.2024.130406",
+   "publisher": "Academy and Industry Research Collaboration Center (AIRCC)",
    "src_type": "article"
   },
   {
@@ -1402,28 +1423,7 @@
    "date": "2024-07-29",
    "pdf": "https://doi.org/10.5121/ijaia.2024.15403",
    "oa_url": "https://doi.org/10.5121/ijaia.2024.15403",
-   "publisher": "",
-   "src_type": "article"
-  },
-  {
-   "doi": "10.5121/ijci.2024.130406",
-   "title": "Fuzzy Cognitive Maps as a Bridge between Symbolic and Sub-Symbolic Artificial Intelligence",
-   "year": 2024,
-   "type": "journal-article",
-   "journal_raw": "International Journal on Cybernetics & Informatics",
-   "volume": "13",
-   "issue": "4",
-   "pages": "57–75",
-   "authors": [
-    "Leon, M."
-   ],
-   "authors_full": [
-    "Maikel Leon"
-   ],
-   "date": "2024-07-18",
-   "pdf": "https://doi.org/10.5121/ijci.2024.130406",
-   "oa_url": "https://doi.org/10.5121/ijci.2024.130406",
-   "publisher": "",
+   "publisher": "Academy and Industry Research Collaboration Center (AIRCC)",
    "src_type": "article"
   },
   {
@@ -1613,8 +1613,8 @@
     "Maikel Leon"
    ],
    "date": "2022-04-27",
-   "pdf": "",
-   "oa_url": "https://research.tilburguniversity.edu/en/publications/2007d7e5-f201-4c0e-b1ae-50c71b14bf46",
+   "pdf": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
+   "oa_url": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
    "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "article",
    "journal": "IEEE Transactions on Cybernetics",
@@ -1641,7 +1641,7 @@
     "Maikel Leon",
     "Gonzalo Nápoles"
    ],
-   "date": "2020-01-01",
+   "date": "2020-12-08",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Science+Business Media",
@@ -1658,7 +1658,7 @@
    "pages": "77–87",
    "authors": [
     "Nápoles, G.",
-    "wrong, A. i.",
+    "Salmeron, J. L.",
     "Froelich, W.",
     "Falcón, R.",
     "Leon, M.",
@@ -1668,7 +1668,7 @@
    ],
    "authors_full": [
     "Gonzalo Nápoles",
-    "Affiliation is wrong",
+    "Jose L. Salmeron",
     "Wojciech Froelich",
     "Rafael Falcón",
     "Maikel Leon",
@@ -1676,7 +1676,7 @@
     "Rafael Bello",
     "Koen Vanhoof"
    ],
-   "date": "2019-07-16",
+   "date": "2019-07-17",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Nature",
@@ -1704,8 +1704,8 @@
     "Koen Vanhoof"
    ],
    "date": "2018-11-01",
-   "pdf": "",
-   "oa_url": "http://hdl.handle.net/1942/27948",
+   "pdf": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
+   "oa_url": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "publisher": "World Scientific",
    "src_type": "article",
    "journal": "International Journal on Artificial Intelligence Tools",
@@ -1734,7 +1734,7 @@
     "Koen Vanhoof",
     "Rafael Bello"
    ],
-   "date": "2017-08-04",
+   "date": "2017-08-05",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Nature",
@@ -1773,7 +1773,7 @@
    "year": 2016,
    "type": "conference-paper",
    "journal_raw": "IEEE Symposium Series on Computational Intelligence (SSCI)",
-   "volume": "146",
+   "volume": "2016",
    "issue": "",
    "pages": "1–8",
    "authors": [
@@ -1793,7 +1793,7 @@
    "date": "2016-12-01",
    "pdf": "",
    "oa_url": "http://hdl.handle.net/1942/23150",
-   "publisher": "",
+   "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "conference-paper"
   },
   {
@@ -1890,7 +1890,7 @@
     "Da Ruan",
     "Koen Vanhoof"
    ],
-   "date": "2013-03-20",
+   "date": "2013-03-21",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Science+Business Media",
@@ -1921,7 +1921,7 @@
     "Da Ruan",
     "Koen Vanhoof"
    ],
-   "date": "2013-01-01",
+   "date": "2013-01-26",
    "pdf": "",
    "oa_url": "",
    "publisher": "Atlantis Press",
@@ -2035,7 +2035,7 @@
    "year": 2012,
    "type": "conference-paper",
    "journal_raw": "Advances in Intelligent Systems and Computing",
-   "volume": "",
+   "volume": "171",
    "issue": "",
    "pages": "57–66",
    "authors": [
@@ -2141,7 +2141,7 @@
     "Koen Vanhoof",
     "Geert Wets"
    ],
-   "date": "2010-11-11",
+   "date": "2010-11-12",
    "pdf": "",
    "oa_url": "",
    "publisher": "Springer Science+Business Media",
@@ -2307,7 +2307,7 @@
    "year": 2009,
    "type": "conference-paper",
    "journal_raw": "Mexican International Conference on Artificial Intelligence",
-   "volume": "1",
+   "volume": "",
    "issue": "",
    "pages": "179–184",
    "authors": [
@@ -2323,7 +2323,7 @@
    "date": "2009-11-01",
    "pdf": "",
    "oa_url": "",
-   "publisher": "",
+   "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "conference-paper"
   },
   {
@@ -2504,7 +2504,7 @@
    "date": "2007-11-01",
    "pdf": "",
    "oa_url": "",
-   "publisher": "",
+   "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "conference-paper"
   },
   {
@@ -2537,31 +2537,31 @@
    "title": "Concept Maps Combined with Case-Based Reasoning in Order to Elaborate Intelligent Teaching/Learning Systems",
    "year": 2007,
    "type": "conference-paper",
-   "journal_raw": "International Conference on Intelligent Systems Design and Applications (ISDA)",
+   "journal_raw": "Seventh International Conference on Intelligent Systems Design and Applications (ISDA 2007)",
    "volume": "",
    "issue": "",
    "pages": "",
    "authors": [
     "Leon, M.",
-    "Sánchez, N. M.",
+    "Sanchez, N. M.",
     "Valdivia, Z. G.",
-    "Bello, R."
+    "Perez, R. B."
    ],
    "authors_full": [
     "Maikel Leon",
-    "Natalia Martínez Sánchez",
-    "Zenaida García Valdivia",
-    "Rafael Bello"
+    "Natalia Martinez Sanchez",
+    "Zenaida Garcia Valdivia",
+    "Rafael Bello Perez"
    ],
-   "date": "2007-10-01",
+   "date": "2007-10",
    "pdf": "",
    "oa_url": "",
-   "publisher": "",
-   "src_type": "conference-paper"
+   "publisher": "IEEE",
+   "src_type": "proceedings-article"
   },
   {
    "doi": "10.1145/1352694.1352697",
-   "title": "Concept maps and case-based reasoning",
+   "title": "Concept maps and case-based reasoning: a perspective for the intelligent teaching/learning systems",
    "year": 2007,
    "type": "conference-paper",
    "journal_raw": "Euro American Conference on Telematics and Information Systems",

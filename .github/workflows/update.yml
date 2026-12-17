@@ -2,17 +2,25 @@ name: Update publications and metrics
 
 on:
   workflow_dispatch:        # the "Run workflow" button
-  schedule:
-    - cron: "17 11 1 * *"   # also runs on the 1st of every month
+  push:                     # the monthly CV and bio update (a Claude scheduled task) saves
+    branches: [main]        # the new Google Scholar numbers and CV; that push runs this
+    paths:
+      - "data/config.json"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

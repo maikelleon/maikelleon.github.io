@@ -34,7 +34,7 @@ Spanish fields are optional. When left blank, the English text shows on the Span
 
 | Button | Result |
 |---|---|
-| Update publications and citations | Pulls papers from ORCID and OpenAlex, citations from Google Scholar, and newly reviewed journals from ORCID. Also runs on the 1st of each month |
+| Update publications and citations | Pulls papers from ORCID and OpenAlex, citations from Google Scholar, and newly reviewed journals from ORCID. Also runs every month as part of the CV and bio update, which first saves the latest Google Scholar numbers and the new CV |
 | Check for broken links | Tests every outside link. Runs on the 2nd of each month; if a link is dead you get an email (a GitHub issue) listing it |
 | Visitor stats | Opens the live GoatCounter dashboard. The **Visitors** section at the top of the controls page shows the last 30 days (visitors per day, countries, where visitors came from, clicks such as CV downloads, and screen types), refreshed every six hours; **Refresh now** updates it at once (step 7 above) |
 | Download a backup | The whole site as a zip |

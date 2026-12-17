@@ -257,7 +257,7 @@
    "pdf": "",
    "oa_url": "",
    "publisher": "Elsevier BV",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Information Systems",
    "if": 4.0
   },
@@ -457,7 +457,7 @@
    "journal_raw": "WSEAS Transactions on Systems",
    "volume": "25",
    "issue": "",
-   "pages": "609",
+   "pages": "609–632",
    "authors": [
     "Leon, M."
    ],
@@ -478,7 +478,7 @@
    "journal_raw": "WSEAS Transactions on Computer Research",
    "volume": "14",
    "issue": "",
-   "pages": "617",
+   "pages": "617–637",
    "authors": [
     "Leon, M."
    ],
@@ -706,7 +706,7 @@
    "journal_raw": "WSEAS Transactions on Information Science and Applications",
    "volume": "23",
    "issue": "",
-   "pages": "262",
+   "pages": "262–275",
    "authors": [
     "Leon, M."
    ],
@@ -796,7 +796,7 @@
    "journal_raw": "WSEAS Transactions on Computer Research",
    "volume": "14",
    "issue": "",
-   "pages": "141",
+   "pages": "141–153",
    "authors": [
     "Leon, M."
    ],
@@ -947,7 +947,7 @@
    "pdf": "",
    "oa_url": "",
    "publisher": "Elsevier BV",
-   "src_type": "article",
+   "src_type": "review",
    "journal": "Information Systems",
    "if": 4.0
   },
@@ -991,7 +991,7 @@
    "pdf": "https://ojs.ukscip.com/index.php/jic/article/download/1434/964",
    "oa_url": "https://ojs.ukscip.com/index.php/jic/article/download/1434/964",
    "publisher": "UK Scientific Publishing Limited",
-   "src_type": "article"
+   "src_type": "review"
   },
   {
    "doi": "10.31031/cojec.2025.03.000563",
@@ -1012,7 +1012,7 @@
    "pdf": "https://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
    "oa_url": "https://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
    "publisher": "Crimson Publishers",
-   "src_type": "article"
+   "src_type": "review"
   },
   {
    "doi": "10.55708/js0408004",
@@ -1030,8 +1030,8 @@
     "Maikel Leon"
    ],
    "date": "2025-08-01",
-   "pdf": "",
-   "oa_url": "",
+   "pdf": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
+   "oa_url": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
    "publisher": "",
    "src_type": "article"
   },
@@ -1114,8 +1114,8 @@
     "Maikel Leon"
    ],
    "date": "2025-04-01",
-   "pdf": "",
-   "oa_url": "",
+   "pdf": "https://www.jenrs.com/?sdm_process_download=1&download_id=14047",
+   "oa_url": "https://www.jenrs.com/?sdm_process_download=1&download_id=14047",
    "publisher": "",
    "src_type": "article"
   },
@@ -1316,8 +1316,8 @@
     "Maikel Leon"
    ],
    "date": "2024-08-28",
-   "pdf": "http://dx.doi.org/10.5121/ijsc.2024.15302",
-   "oa_url": "http://dx.doi.org/10.5121/ijsc.2024.15302",
+   "pdf": "https://doi.org/10.5121/ijsc.2024.15302",
+   "oa_url": "https://doi.org/10.5121/ijsc.2024.15302",
    "publisher": "Academy and Industry Research Collaboration Center (AIRCC)",
    "src_type": "article"
   },
@@ -1513,8 +1513,8 @@
     "Maikel Leon"
    ],
    "date": "2024-01-01",
-   "pdf": "",
-   "oa_url": "https://doi.org/10.18178/ijlt.10.5.571-575",
+   "pdf": "http://www.ijlt.org/articles/2024/IJLT-V10N5-571.pdf",
+   "oa_url": "http://www.ijlt.org/articles/2024/IJLT-V10N5-571.pdf",
    "publisher": "",
    "src_type": "article"
   },

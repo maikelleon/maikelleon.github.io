@@ -173,11 +173,11 @@
   },
   "_metrics_help": "Google Scholar numbers. The update tries to refresh them from your Scholar profile; if Google blocks it, these values stay as they are. You can also edit them by hand.",
   "metrics": {
-    "citations": 1131,
+    "citations": 1206,
     "h_index": 20,
-    "i10_index": 26,
+    "i10_index": 28,
     "source": "Google Scholar",
-    "checked": "2026-10"
+    "checked": "2026-12"
   },
   "since_year": 2015,
   "_goatcounter_help": "Visitor stats: after creating a free GoatCounter account, put its code here (for maikelleon.goatcounter.com, the code is maikelleon). Leave empty for no analytics.",

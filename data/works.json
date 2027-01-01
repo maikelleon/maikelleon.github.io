@@ -39,8 +39,8 @@
     "Maikel Leon"
    ],
    "date": "2026-08-13",
-   "pdf": "",
-   "oa_url": "https://doi.org/10.3390/bdcc10080272",
+   "pdf": "https://www.mdpi.com/2504-2289/10/8/272/pdf",
+   "oa_url": "https://www.mdpi.com/2504-2289/10/8/272/pdf",
    "publisher": "Multidisciplinary Digital Publishing Institute",
    "src_type": "article",
    "journal": "Big Data and Cognitive Computing",
@@ -314,8 +314,8 @@
     "Maikel Leon"
    ],
    "date": "2022-04-27",
-   "pdf": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
-   "oa_url": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
+   "pdf": "https://repository.tilburguniversity.edu/bitstreams/e5527a9d-4119-4f4a-a1ef-f13dfb5d6b9c/download",
+   "oa_url": "https://repository.tilburguniversity.edu/bitstreams/e5527a9d-4119-4f4a-a1ef-f13dfb5d6b9c/download",
    "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "article",
    "journal": "IEEE Transactions on Cybernetics",
@@ -342,7 +342,7 @@
     "Isel Grau",
     "Koen Vanhoof"
    ],
-   "date": "2018-11-01",
+   "date": "2018-11-14",
    "pdf": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "oa_url": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "publisher": "World Scientific",
@@ -530,8 +530,8 @@
     "Maikel Leon"
    ],
    "date": "2026-08-13",
-   "pdf": "",
-   "oa_url": "https://doi.org/10.3390/bdcc10080272",
+   "pdf": "https://www.mdpi.com/2504-2289/10/8/272/pdf",
+   "oa_url": "https://www.mdpi.com/2504-2289/10/8/272/pdf",
    "publisher": "Multidisciplinary Digital Publishing Institute",
    "src_type": "article",
    "journal": "Big Data and Cognitive Computing",
@@ -994,6 +994,27 @@
    "src_type": "review"
   },
   {
+   "doi": "10.55708/js0408004",
+   "title": "Magnetic AI Explainability: Retrofit Agents for Post-Hoc Transparency in Deployed Machine-Learning Systems",
+   "year": 2025,
+   "type": "journal-article",
+   "journal_raw": "Journal of Engineering Research and Sciences",
+   "volume": "4",
+   "issue": "8",
+   "pages": "31–40",
+   "authors": [
+    "Leon, M."
+   ],
+   "authors_full": [
+    "Maikel Leon"
+   ],
+   "date": "2025-08-20",
+   "pdf": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
+   "oa_url": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
+   "publisher": "",
+   "src_type": "article"
+  },
+  {
    "doi": "10.31031/cojec.2025.03.000563",
    "title": "Toward Robust and Scalable Evaluation of AI Models: Past Practices, Current Tooling and Future Directions",
    "year": 2025,
@@ -1013,27 +1034,6 @@
    "oa_url": "https://crimsonpublishers.com/cojec/pdf/COJEC.000563.pdf",
    "publisher": "Crimson Publishers",
    "src_type": "review"
-  },
-  {
-   "doi": "10.55708/js0408004",
-   "title": "Magnetic AI Explainability: Retrofit Agents for Post-Hoc Transparency in Deployed Machine-Learning Systems",
-   "year": 2025,
-   "type": "journal-article",
-   "journal_raw": "Journal of Engineering Research and Sciences",
-   "volume": "4",
-   "issue": "8",
-   "pages": "31–40",
-   "authors": [
-    "Leon, M."
-   ],
-   "authors_full": [
-    "Maikel Leon"
-   ],
-   "date": "2025-08-01",
-   "pdf": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
-   "oa_url": "https://www.jenrs.com/?sdm_process_download=1&download_id=40243",
-   "publisher": "",
-   "src_type": "article"
   },
   {
    "doi": "10.31031/rdms.2025.22.001027",
@@ -1064,7 +1064,7 @@
    "journal_raw": "Biomedical Journal of Scientific & Technical Research",
    "volume": "62",
    "issue": "2",
-   "pages": "",
+   "pages": "54403–54412",
    "authors": [
     "Leon, M."
    ],
@@ -1113,7 +1113,7 @@
    "authors_full": [
     "Maikel Leon"
    ],
-   "date": "2025-04-01",
+   "date": "2025-04-27",
    "pdf": "https://www.jenrs.com/?sdm_process_download=1&download_id=14047",
    "oa_url": "https://www.jenrs.com/?sdm_process_download=1&download_id=14047",
    "publisher": "",
@@ -1150,7 +1150,7 @@
    "journal_raw": "Advances in Science, Technology and Engineering Systems Journal",
    "volume": "10",
    "issue": "2",
-   "pages": "01–11",
+   "pages": "1–11",
    "authors": [
     "Leon, M."
    ],
@@ -1285,7 +1285,7 @@
    "journal_raw": "Advances in Science, Technology and Engineering Systems Journal",
    "volume": "9",
    "issue": "5",
-   "pages": "9–20",
+   "pages": "09–20",
    "authors": [
     "Leon, M.",
     "DeSimone, H."
@@ -1613,8 +1613,8 @@
     "Maikel Leon"
    ],
    "date": "2022-04-27",
-   "pdf": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
-   "oa_url": "https://pure.tue.nl/ws/files/307625846/Recurrence-Aware_Long-Term_Cognitive_Network_for_Explainable_Pattern_Classification.pdf",
+   "pdf": "https://repository.tilburguniversity.edu/bitstreams/e5527a9d-4119-4f4a-a1ef-f13dfb5d6b9c/download",
+   "oa_url": "https://repository.tilburguniversity.edu/bitstreams/e5527a9d-4119-4f4a-a1ef-f13dfb5d6b9c/download",
    "publisher": "Institute of Electrical and Electronics Engineers",
    "src_type": "article",
    "journal": "IEEE Transactions on Cybernetics",
@@ -1653,7 +1653,7 @@
    "year": 2019,
    "type": "book-chapter",
    "journal_raw": "Smart Innovation, Systems and Technologies",
-   "volume": "",
+   "volume": "142",
    "issue": "",
    "pages": "77–87",
    "authors": [
@@ -1703,7 +1703,7 @@
     "Isel Grau",
     "Koen Vanhoof"
    ],
-   "date": "2018-11-01",
+   "date": "2018-11-14",
    "pdf": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "oa_url": "https://documentserver.uhasselt.be//bitstream/1942/27948/1/manuscript.pdf",
    "publisher": "World Scientific",
@@ -1804,7 +1804,7 @@
    "journal_raw": "Proceedings of the AAAI Conference on Artificial Intelligence",
    "volume": "30",
    "issue": "1",
-   "pages": "",
+   "pages": "4361–4362",
    "authors": [
     "Leon, M.",
     "Nápoles, G."
@@ -2332,7 +2332,7 @@
    "year": 2009,
    "type": "book-chapter",
    "journal_raw": "International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-   "volume": "",
+   "volume": "2",
    "issue": "",
    "pages": "88–93",
    "authors": [
